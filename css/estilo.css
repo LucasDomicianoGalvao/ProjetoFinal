@@ -1,0 +1,148 @@
+/* ----------------------------- */
+/*           FUNDO               */
+/* ----------------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('../img/matrix.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+/* ----------------------------- */
+/*      CONTAINER PRINCIPAL      */
+/* ----------------------------- */
+.container {
+    background: #000000cc;
+    padding: 40px;
+    width: 500px;
+    margin: 50px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #000;
+    text-align: center;
+}
+
+/* Card interno */
+.card {
+    background: #000;
+    padding: 30px;
+    width: 90%;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #00ff00;
+}
+
+/* Títulos */
+h1, h2 {
+    color: #fff;
+    font-weight: bold;
+}
+
+/* ----------------------------- */
+/*            BOTÕES             */
+/* ----------------------------- */
+.btn, button {
+    display: block;
+    margin: 15px auto;
+    padding: 12px;
+    width: 80%;
+    background: #04532e;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover, button:hover {
+    background: #022d1d;
+}
+
+/* Botões pequenos (editar/excluir) */
+.btn.small {
+    padding: 6px 10px;
+    font-size: 14px;
+    width: auto;
+    display: inline-block;
+}
+
+/* Botão Excluir */
+.btn.delete {
+    background-color: #800000;
+}
+
+.btn.delete:hover {
+    background-color: #b30000;
+}
+
+/* ----------- Ajuste importante: botões em coluna ----------- */
+table td .btn.small {
+    display: block;       /* um botão por linha */
+    width: 100%;          /* ocupa 100% da célula */
+    margin: 5px 0;        /* espaço entre botões */
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ----------------------------- */
+/*          INPUTS               */
+/* ----------------------------- */
+input, select, textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* ----------------------------- */
+/*           TABELAS             */
+/* ----------------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #000;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #00ff00;
+}
+
+table th {
+    background: #003300;
+}
+/* célula com botões */
+td .btn.small {
+    display: block;        /* botão ocupa a linha inteira */
+    width: 100%;           /* ocupa toda a largura da célula */
+    margin: 6px 0;         /* espaço entre eles */
+    text-align: center;
+}
+
+/* botão editar */
+.btn.edit {
+    background-color: #006600;
+}
+
+.btn.edit:hover {
+    background-color: #009900;
+}
+
+/* botão excluir */
+.btn.delete {
+    background-color: #800000;
+}
+
+.btn.delete:hover {
+    background-color: #b30000;
+}
